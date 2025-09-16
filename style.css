@@ -1,0 +1,28 @@
+img {
+    border-radius: 75px;
+    height: 300px;
+    width: 300px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+body {
+
+    background-color: rgb(37, 81, 177);
+    font-family: "Trebuchet MS";
+    color: rgb(206, 81, 46);
+    text-align: center;
+}
+
+a   {
+    background-color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+    color: slateblue;
+}
+    
